@@ -2,7 +2,7 @@
 
 # 🧠 Nexus
 
-**Plataforma de apoyo académico cognitivo.** Combina un test psicométrico de estilos de aprendizaje con una sala de estudio que usa la cámara del propio dispositivo para medir el nivel de presencia y concentración en tiempo real — todo procesado en el navegador, sin backend ni envío de datos a servidores externos.
+**Plataforma de apoyo académico.** Combina un test de estilos de aprendizaje con una sala de estudio que usa la cámara del propio dispositivo para medir el nivel de presencia y concentración en tiempo real — todo procesado en el navegador, sin backend ni envío de datos a servidores externos.
 
 > Proyecto personal construido de principio a fin (producto, diseño de la métrica y código) para explorar visión por computador en el navegador y aprendizaje automático on-device aplicados a un problema real: por qué nos cuesta mantenernos concentrados al estudiar.
 
